@@ -1,0 +1,47 @@
+Manuel d'utilisation — Cluedo (Jeu Web)
+
+Plateforme : Navigateur web
+Public : Tout public
+
+1. Bienvenue et but du jeu
+
+Cluedo est un jeu d'enquête et de logique jouable directement dans votre navigateur. Explorez les différentes pièces du manoir, formulez des hypothèses pour récolter des indices et découvrez qui est le meurtrier.
+Objectif : identifier les trois éléments de la solution secrète :
+• Le personnage coupable
+• L'arme utilisée
+• La pièce où le crime a été commis
+
+2. Prérequis techniques
+
+• Navigateurs recommandés : Google Chrome, Mozilla Firefox.
+• Réseau : accès au réseau local requis pour joindre le serveur du jeu.
+
+3. Démarrer une partie
+
+1. Ouvrez l'adresse du jeu dans votre navigateur : http://salavin.sio1.lab/Cluedo/pages/accueil.php
+2. Cliquez sur Jouer sur l'écran d'accueil.
+3. Sélectionnez Nouvelle partie.
+4. Choisissez votre personnage pour lancer l'enquête.
+5. Vous débutez automatiquement la partie dans le Hall.
+
+4. Commandes et interface
+
+• Déplacement : cliquez sur le bouton correspondant à une pièce accessible pour vous y rendre.
+• Formuler une hypothèse : une fois dans une pièce, sélectionnez un suspect et une arme dans les menus proposés pour tester votre théorie.
+• Historique des hypothèses (bas de l'écran) : récapitule l'ensemble de vos tentatives et les indices obtenus afin de suivre votre raisonnement sans vous perdre.
+
+5. Règles et déroulement du jeu
+
+1. Au lancement, le jeu tire au hasard une solution secrète (un coupable, une arme, un lieu).
+2. Déplacez-vous de pièce en pièce en empruntant les portes disponibles.
+3. Dans chaque pièce, formulez une hypothèse associant la pièce où vous vous trouvez, un personnage et une arme.
+
+Système d'indices
+
+• Si votre hypothèse est incorrecte, le jeu vous révèle l'un des éléments qui ne correspond pas à la solution secrète.
+• Utilisez ces éliminations successives pour déduire la bonne combinaison.
+
+Victoire et score
+
+• Pas de game over : vous ne pouvez pas perdre la partie ; seule votre logique est mise à l'épreuve.
+• Lorsque vous trouvez simultanément les trois bons éléments, vous remportez l'enquête.
